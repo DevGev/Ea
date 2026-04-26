@@ -1,0 +1,10 @@
+� [X] Display if current buffer is saved as file using file hashing.
+· [X] Undo history.
+· [X] Show compile status in 'info bar'.
+· Undo history chunks / categories with timestamps.
+· Embed terminal to create an IDE like environment.
+· (English / Swedish) spell checker.
+· Support for tabs and multiple buffers.
+· Increased C and C++ code comprehension.
+· Support configurations.
+· Read file extension to determine language.

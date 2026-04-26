@@ -1,0 +1,91 @@
+#ifndef CSYNTAX_H
+#define CSYNTAX_H
+
+/* default theme */
+char g_default_syntax_theme[] = 
+    "0 202 202 202\n"
+    "1 255 98 98\n"
+    "2 67 182 140\n"
+    "3 209 114 255\n"
+    "4 238 152 87\n"
+    "5 255 184 108\n"
+    "6 100 165 255\n"
+    "7 233 233 140\n"
+    "8 180 180 180\n";
+
+/* C/C++ syntax code */
+char g_syntax_engine_code_c[] = 
+    "0 2 bool\n"
+    "0 2 int\n"
+    "0 2 short\n"
+    "0 2 unsigned\n"
+    "0 2 signed\n"
+    "0 2 float\n"
+    "0 2 double\n"
+    "0 2 long\n"
+    "0 2 uint32_t\n"
+    "0 2 uint16_t\n"
+    "0 2 uint8_t\n"
+    "0 2 int32_t\n"
+    "0 2 int16_t\n"
+    "0 2 int8_t\n"
+    "0 2 string\n"
+    "0 2 char\n"
+    "0 2 void\n"
+
+    "0 3 #undef\n"
+    "0 3 #define\n"
+    "0 3 #else\n"
+    "0 3 #elif\n"
+    "0 3 #if\n"
+    "0 3 #endif\n"
+    "0 3 #pragma\n"
+    "0 3 #ifndef\n"
+    "0 3 #ifdef\n"
+    "0 1 #include\n"
+    "0 1 sizeof\n"
+
+    "0 3 namespace\n"
+    "0 3 return\n"
+    "0 3 for\n"
+    "0 3 if\n"
+    "0 3 else\n"
+    "0 3 while\n"
+    "0 3 switch\n"
+    "0 3 break\n"
+    "0 3 enum\n"
+    "0 3 typedef\n"
+    "0 3 union\n"
+    "0 3 auto\n"
+    "0 3 asm\n"
+    "0 3 case\n"
+    "0 3 default\n"
+    "0 3 using\n"
+
+    "0 8 &&\n"
+    "0 8 ||\n"
+    "0 8 !=\n"
+    "0 8 ==\n"
+    "0 8 >=\n"
+    "0 8 <=\n"
+    "0 8 >\n"
+    "0 8 <\n"
+
+    "0 4 public:\n"
+    "0 4 private:\n"
+    "0 4 volatile\n"
+    "0 4 extern\n"
+    "0 4 static\n"
+    "0 4 inline\n"
+    "0 4 const\n"
+    "0 4 class\n"
+    "0 4 struct\n"
+    "0 4 true\n"
+    "0 4 false\n"
+
+    "1 5 0\n"
+    "2 6 0\n"
+    "3 7 0\n"
+    "4 8 0\n";
+
+#endif

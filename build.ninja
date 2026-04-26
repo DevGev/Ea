@@ -1,0 +1,20 @@
+rule c
+    command = gcc -I./ea/ -c $in -o $out -g
+
+rule link
+    command = gcc -o $out $in
+
+build ./build/main.o: c ./ea/main.c
+build ./build/editor.o: c ./ea/editor.c
+build ./build/render.o: c ./ea/render.c
+build ./build/errors.o: c ./ea/errors.c
+build ./build/undo.o: c ./ea/undo.c
+build ./build/selection.o: c ./ea/selection.c
+build ./build/document.o: c ./ea/document.c
+build ./build/syntax.o: c ./ea/syntax.c
+build ./build/completer.o: c ./ea/completer.c
+build ./build/term.o: c ./ea/util/term.c
+build ./build/file.o: c ./ea/util/file.c
+build ./build/util.o: c ./ea/util/util.c
+build ./build/ea: link ./build/main.o ./build/document.o ./build/render.o ./build/file.o ./build/editor.o ./build/term.o ./build/util.o ./build/syntax.o ./build/errors.o ./build/completer.o ./build/undo.o ./build/selection.o
+default ./build/ea
