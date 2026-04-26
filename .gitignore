@@ -54,5 +54,8 @@ dkms.conf
 # debug information files
 *.dwo
 
-
 .ccls-cache/
+.ccls
+.ninja_log
+
+build
